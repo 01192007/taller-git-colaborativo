@@ -1,1 +1,1 @@
-# taller-git-colaborativo
+# taller-git-colaborativoSeccion escrita por Persona C.
